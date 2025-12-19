@@ -1,0 +1,27 @@
+# Core numeric / data / ML
+numpy
+scipy
+pandas
+scikit-learn
+
+# Viz / utilities
+matplotlib
+seaborn
+tqdm
+
+# Columnar / dataset IO
+pyarrow
+polars
+
+# Hugging Face stack (pinning helps stability)
+datasets>=2.18,<3
+transformers>=4.41,<5
+accelerate
+
+# Optional tokenizer dependency (often useful)
+sentencepiece
+
+# Jupyter / tooling
+jupyterlab
+ipykernel
+tensorboard
